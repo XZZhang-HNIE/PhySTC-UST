@@ -1,0 +1,6 @@
+torch>=2.5
+nuscenes-devkit==1.2.0
+numpy>=1.24,<2
+Pillow>=10
+pyquaternion>=0.9.9
+PyYAML>=6.0
